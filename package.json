@@ -1,0 +1,16 @@
+{
+  "name": "centraldeprojetos",
+  "version": "1.0.0",
+  "description": "Uuma central de projetos que visa usar javascript para criar botoes automaticamente",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "projetos",
+    "organização",
+    "boas práticas"
+  ],
+  "author": "Miguel",
+  "license": "ISC"
+}
