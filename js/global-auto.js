@@ -10,7 +10,28 @@ if (botoesProjeto.length > 0) {
             // O index comeca em 0, entao somamos 1 para bater com porjeto 01, projeto 02 etc
             const numeroProjeto = (index + 1).toString().padStart(2, '0');
             window.location.href = `./pages/projeto${numeroProjeto}.html`;
+            
 
         });
     });
 } 
+
+const criarBotaoVoltar = () => {
+    const btnVoltar = document.createElement('button');
+    btnVoltar.innerText = 'Voltar';
+    btnVoltar.className = 'btn-navegacao';
+
+
+    btnVoltar.addEventListener('click', () => {
+        window.location.href = '../index.html'
+    })
+
+    document.body.appendChild(btnVoltar);
+}
+
+// Vendo pela url para colocar o botao de voltar 
+if (botoesProjeto.length === 0) {
+    window.addEventListener('load', () => {
+        criarBotaoVoltar();
+    })
+}
